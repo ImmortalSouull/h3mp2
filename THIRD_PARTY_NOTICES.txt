@@ -1,0 +1,19 @@
+THIRD-PARTY NOTICES — H3MP2
+
+The H3MP2 code is the author's own. The programs in this package are built with the LLVM toolchain and
+contain parts of its runtime libraries, which remain under their own licenses:
+
+1. LLVM runtime libraries (libc++, libc++abi, libunwind, compiler-rt builtins)
+   — in h3mp2.qmod (Android NDK) and in H3MP2-Setup.exe and h3mp_node.exe (llvm-mingw).
+   License: Apache License v2.0 with LLVM Exceptions.
+   https://llvm.org/LICENSE.txt
+
+2. mingw-w64 runtime (CRT startup code and Windows API headers/import libraries)
+   — in H3MP2-Setup.exe and h3mp_node.exe.
+   License: the mingw-w64 runtime is provided under the Zope Public License v2.1 and other permissive
+   terms, as described in its COPYING files.
+   https://www.mingw-w64.org/
+
+3. Android NDK libraries (Bionic libc, libm, libdl, liblog are provided by the device; not shipped).
+
+The game H3VR2 and all its content belong to their respective owners. This package contains no game files.
