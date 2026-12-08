@@ -1,9 +1,9 @@
 [size=5][b]H3MP2 — multiplayer for H3VR2[/b][/size]
-A multiplayer mod for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build, played on PC through [b]Venture[/b]): two players see each other at the base, shoot, throw grenades and hand items over.
+A multiplayer mod for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build, played on PC through [b]Venture[/b]): players see each other, shoot, throw grenades, hand items over and go into raids on the same level.
 
-[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a small dedicated server and a setup program that adds the mod loader to your own copy of the game.[/color]
+[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a small dedicated server and the H3MP2 app that adds the mod loader to your own copy of the game.[/color]
 
-[b]Current version: 0.9.0 (test build)[/b] — download [i]H3MP2-0.9.0.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url]. Notes for every version are in [url=https://github.com/ImmortalSouull/h3mp2/tree/main/docs/releases]docs/releases[/url].
+[b]Current version: 0.10.0 (pre-release, checked with bot players, not yet in the headset)[/b] — download [i]H3MP2-0.10.0.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url]. Notes for every version are in [url=https://github.com/ImmortalSouull/h3mp2/tree/main/docs/releases]docs/releases[/url].
 
 [size=4][b]What it does[/b][/size]
 [list]
@@ -13,33 +13,37 @@ A multiplayer mod for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build
 [*]Items the other player put down stay visible where they lie
 [*][b]Take an item by hand:[/b] close your hand on the other player's item and it moves into your hand; coins too, into your own ATM
 [*][b]Slowmotion for both:[/b] the power-up taken by one player slows time for everyone
-[*]Reconnects by itself if the connection drops
+[*]Items spawned at the terminal show up for the other player at once
+[*][b]Shared raid (first step):[/b] whoever starts a raid first is followed — the others' next raid goes to the same level with the same seed and weather; everyone keeps their own loadout and extraction
+[*]Short in-game notices and a status panel on your left wrist (both can be turned off)
+[*]Reconnects by itself if the connection drops; the mod and game versions are checked when a player joins
+[*]Works together with the Cursed mod
 [/list]
-[b]Not yet:[/b] a shared raid (in a raid each player is in their own world), damage to each other, voice. Money, storage and progress stay personal.
+[b]Not yet:[/b] shared enemies in a raid (each player has their own enemies on the shared level), damage to each other, voice. Money, storage and progress stay personal.
 
 [size=4][b]Requirements[/b][/size]
 [list]
 [*]Each player: their own purchased copy of H3VR2, game version [b]20261204F[/b], installed in [b]Venture[/b] on PC
 [*]A connection between the PCs: LAN, Radmin VPN / ZeroTier / Tailscale, or UDP port 7777 forwarded
 [/list]
-[b]Venture only.[/b] A patched APK does not run on a real Quest. Turn the Cursed mod off while playing together.
+[b]Venture only.[/b] The patched game does not run on a real Quest. Every player and the server need the same H3MP2 version.
 
 [size=4][b]Installation[/b][/size]
 [list=1]
-[*]Unpack the archive and run [b]H3MP2-Setup.exe[/b] (choose the language first). It makes an APK with the mod loader from your own copy and saves the settings. No Python, Java or Android tools needed.
-[*]In Venture → H3VR2 → Mods, drag the new [i]H3VR2-200584-h3mp2.apk[/i], then [i]h3mp2.qmod[/i].
-[*]The host runs [b]Start server.bat[/b]; the other player checks the connection with [b]Check connection.bat[/b].
+[*]Unpack the archive and run [b]H3MP2-Setup.exe[/b]. It installs the H3MP2 app (Start menu and Desktop shortcuts, no admin rights). English, Russian, Polish, German, Spanish.
+[*]Close Venture and press [b]Install[/b]. The app finds the game and Venture on any drive, adds the mod loader to your own copy and installs the mod (on Venture 0.3+ into the Mods tab). Nothing to drag; "Restore original game" brings the original back.
+[*]One player: [b]Host[/b] page → Start server → send the invite code. The other: [b]Play[/b] page → paste the code → Join.
 [*]Both start the game and go to the base.
 [/list]
 Full guide: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3mp2/blob/main/INSTALL.md]Инструкция (Русский)[/url]
 
-The setup only swaps the game's libmain.so for the mod loader and re-signs your own APK with a key created on your PC. It does not touch the manifest, game code or license checks. [b]Never share your patched APK.[/b]
+The setup only swaps the game's libmain.so for the mod loader and re-signs your own copy with a key created on your PC. It does not touch the manifest, game code or license checks. [b]Never share your patched game.[/b]
 
 [size=4][b]Bugs[/b][/size]
-Send the game log [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i] with a short description: [url=https://github.com/ImmortalSouull/h3mp2/issues]GitHub Issues[/url] or Discord [b]immortal_souul[/b].
+Send the game log (app → Help → Game logs, file [i]runtime-com.rustltd.h3vr2.log[/i]) with a short description: [url=https://github.com/ImmortalSouull/h3mp2/issues]GitHub Issues[/url] or Discord [b]immortal_souul[/b].
 
 [size=4][b]How this mod was made[/b][/size]
-The mod was written with the AI assistant Claude (Anthropic) under my direction. I set what the mod must do and how co-op must work, and tested every version in the headset myself against bot players. The AI wrote the code and the network protocol, analysed the game's code and fixed the problems I found. No AI-generated art, models, textures or audio are included.
+The mod was written with the AI assistant Claude (Anthropic) under my direction. I set what the mod must do and how co-op must work, and test the releases in the headset myself against bot players. The AI wrote the code and the network protocol, analysed the game's code and fixed the problems I found. No AI-generated art, models, textures or audio are included.
 
 [size=4][b]License[/b][/size]
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only on [url=https://github.com/ImmortalSouull/h3mp2]GitHub[/url] and on this Nexus Mods page. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url], [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].

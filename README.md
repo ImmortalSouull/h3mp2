@@ -10,9 +10,10 @@ A multiplayer mod for **Hot Dogs, Horseshoes & Hand Grenades 2** (Quest build, p
 > the mod, a small dedicated server and a setup program that adds the mod loader to your own copy of the
 > game.
 
-**Current version: 0.9.0 (test build)** — download `H3MP2-0.9.0.zip` from [Releases](../../releases).
-It was tested against bot players on one PC; the first test by two real players is still ahead. Notes for
-every version are in [docs/releases](docs/releases).
+**Current version: 0.10.0 (test build)** — download `H3MP2-0.10.0.zip` from [Releases](../../releases).
+0.10.0 fixes what the first game by two real players turned up. It also adds the H3MP2 app and the first
+step of a shared raid. This version has not been played in the headset yet. Notes for every version are
+in [docs/releases](docs/releases).
 
 ## Features
 
@@ -25,10 +26,16 @@ every version are in [docs/releases](docs/releases).
   hand. Coins move the same way and go into your own ATM.
 - **Slowmotion for both:** the power-up taken by one player slows time for everyone. Other power-ups are
   personal.
+- **Shared raid (first step):** when one player starts a raid, the others' next raid goes to the same
+  level with the same seed and weather. Everyone keeps their own loadout and extraction.
+- In-game notices (who joined, connection, item received) and a status panel on your left wrist (server
+  and players). Both can be turned off in the app.
 - Reconnects by itself within 5–10 seconds if the connection or the server drops.
+- The H3MP2 app installs the mod into Venture, shows versions and updates, runs the server and finds
+  servers on your network.
 
-**Not yet:** a shared raid (in a raid each player is in their own world), damage to each other, voice
-(use Discord). Money, storage and progress stay personal.
+**Not yet:** shared enemies in a raid (on the shared level each player has their own enemies), damage to
+each other, voice (use Discord). Money, storage and progress stay personal.
 
 | | |
 |---|---|
@@ -36,27 +43,30 @@ every version are in [docs/releases](docs/releases).
 | Platform | Venture on PC only (a patched APK does not run on a real Quest) |
 | Players | made for 2; tested with 3 (one player and two bots) |
 | Network | LAN, a virtual LAN (Radmin VPN / ZeroTier / Tailscale) or UDP port 7777 forwarded |
-| Other mods | turn Cursed off while playing together |
+| Other mods | Cursed works together with H3MP2; best if both players have it |
+| Versions | every player and the server need the same H3MP2 version (0.10.0 does not play with 0.9.x) |
 
 ## Installation
 
 Full guide: **[INSTALL_EN.md](INSTALL_EN.md)** · [Инструкция (RU)](INSTALL.md)
 
-1. Unpack `H3MP2-0.9.0.zip` and run **`H3MP2-Setup.exe`** (choose the language first). It finds the game
-   in Venture, makes an APK with the mod loader from **your own** copy, asks your nickname and who runs
-   the server, and saves the mod settings. No Python, Java or Android tools needed.
-2. In Venture → H3VR2 → **Mods**, drag the new `H3VR2-200584-h3mp2.apk`, then `h3mp2.qmod`.
-3. The player who hosts runs **`Start server.bat`**; the other checks the connection with
-   **`Check connection.bat`**.
+1. Unpack `H3MP2-0.10.0.zip` and run **`H3MP2-Setup.exe`**. It installs the **H3MP2 app** (Start menu
+   and Desktop shortcuts, no admin rights).
+2. Close Venture and press **"Install"**. The app finds the game and Venture on any drive, adds the mod
+   loader to **your own** copy of the game and installs the mod (on Venture 0.3+ into the Mods tab).
+   Nothing to drag; the original is kept and "Restore original game" brings it back.
+3. One player: **"Host"** page → "Start server" → send the friend the code. The other: **"Play"** page →
+   paste the code → "Join". On the same network (LAN, Radmin VPN, ZeroTier) the server shows up in the
+   list by itself.
 4. Both start the game and go to the base: you see each other within 5–10 seconds.
 
-The setup only swaps the game's `libmain.so` for the mod loader and re-signs **your own** APK with a key
-created on your PC. It does not touch the manifest, game code or license checks. Never share your
-patched APK: everyone makes their own.
+The app only swaps the game's `libmain.so` for the mod loader and re-signs **your own** copy with a key
+created on your PC. It does not touch the manifest, game code or license checks. No game files are sent
+anywhere. Never share your patched game: everyone makes their own.
 
 ## Known limits
 
-- In a raid each player has their own level, weather and enemies.
+- In a raid the level, seed and weather are shared, but each player has their own enemies.
 - No damage between players.
 - Tied to game version 20261204F: after a game update a new mod build is needed.
 - Windows SmartScreen may warn about `H3MP2-Setup.exe` (unsigned): "More info" → "Run anyway".

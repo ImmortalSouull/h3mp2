@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "mod": {
+    "version": "0.10.0",
+    "asset": "H3MP2-0.10.0.zip",
+    "sha256": "35456272f00951e98749dd64b5547be5d9b93304146f109a67f0d0a154b5e09c"
+  },
+  "game": {
+    "versionName": "20261204F",
+    "versionCode": "200584",
+    "newest": "20261204F",
+    "newestCode": "200584"
+  },
+  "venture": {
+    "stable": "0.2.5.1",
+    "alpha": "0.3.0-alpha.19",
+    "download": "https://venture-emu.org/",
+    "releases": "https://github.com/Villagers654/Venture/releases"
+  }
+}
