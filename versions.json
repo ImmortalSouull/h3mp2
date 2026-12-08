@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "mod": {
-    "version": "0.10.4",
-    "asset": "H3MP2-0.10.4.zip",
-    "sha256": "7ec7de59a92088f853855a0e4f0ad4c00b2a0dd910b66a7bd0f0fd0cb16283bd"
+    "version": "0.10.5",
+    "asset": "H3MP2-0.10.5.zip",
+    "sha256": "3dfc790bb8748f20fc7399809cdc6a339d8cad84950eeb8cf10c7701e7c66bbf"
   },
   "game": {
     "versionName": "20261204F",
