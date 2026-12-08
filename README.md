@@ -10,9 +10,10 @@ A multiplayer mod for **Hot Dogs, Horseshoes & Hand Grenades 2** (Quest build, p
 > the mod, a small dedicated server and a setup program that adds the mod loader to your own copy of the
 > game.
 
-**Current version: 0.10.0 (test build)** — download `H3MP2-0.10.0.zip` from [Releases](../../releases).
-0.10.0 fixes what the first game by two real players turned up. It also adds the H3MP2 app and the first
-step of a shared raid. This version has not been played in the headset yet. Notes for every version are
+**Current version: 0.10.1 (test build)** — download `H3MP2-0.10.1.zip` from [Releases](../../releases).
+0.10.0 fixed what the first game by two real players turned up and added the H3MP2 app and the first step
+of a shared raid; 0.10.1 makes the shared raid sturdier and prepares shared enemies. This version has not
+been played in the headset yet. Notes for every version are
 in [docs/releases](docs/releases).
 
 ## Features
@@ -44,13 +45,13 @@ each other, voice (use Discord). Money, storage and progress stay personal.
 | Players | made for 2; tested with 3 (one player and two bots) |
 | Network | LAN, a virtual LAN (Radmin VPN / ZeroTier / Tailscale) or UDP port 7777 forwarded |
 | Other mods | Cursed works together with H3MP2; best if both players have it |
-| Versions | every player and the server need the same H3MP2 version (0.10.0 does not play with 0.9.x) |
+| Versions | every player and the server need the same H3MP2 version (0.10.x does not play with 0.9.x) |
 
 ## Installation
 
 Full guide: **[INSTALL_EN.md](INSTALL_EN.md)** · [Инструкция (RU)](INSTALL.md)
 
-1. Unpack `H3MP2-0.10.0.zip` and run **`H3MP2-Setup.exe`**. It installs the **H3MP2 app** (Start menu
+1. Unpack `H3MP2-0.10.1.zip` and run **`H3MP2-Setup.exe`**. It installs the **H3MP2 app** (Start menu
    and Desktop shortcuts, no admin rights).
 2. Close Venture and press **"Install"**. The app finds the game and Venture on any drive, adds the mod
    loader to **your own** copy of the game and installs the mod (on Venture 0.3+ into the Mods tab).
