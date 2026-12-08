@@ -11,11 +11,11 @@ the code on the **"Play"** page → both start the game.
 > - Every player needs **their own purchased** H3VR2 in Venture. This repository contains no game files.
 >   The app changes only your own copy on your own PC; never share it.
 > - Built for game version **20261204F** (folder `200584` in Venture). Both players need the same game
->   version and the same H3MP2 version (0.10.x does not play with 0.9.x; 0.10.0 and 0.10.1 play together).
+>   version and the same H3MP2 version (0.10.x does not play with 0.9.x; 0.10.0, 0.10.1 and 0.10.2 play together).
 
 ## 1. Download
 
-`H3MP2-0.10.1.zip` in [Releases](../../releases) → **Assets**. Both players need the same version.
+`H3MP2-0.10.2.zip` in [Releases](../../releases) → **Assets**. Both players need the same version.
 
 | File | What it is |
 |---|---|

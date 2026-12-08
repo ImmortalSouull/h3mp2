@@ -10,9 +10,10 @@ A multiplayer mod for **Hot Dogs, Horseshoes & Hand Grenades 2** (Quest build, p
 > the mod, a small dedicated server and the H3MP2 app, which adds the mod loader to your own copy of the
 > game.
 
-**Current version: 0.10.1 (test build)** — download `H3MP2-0.10.1.zip` from [Releases](../../releases).
+**Current version: 0.10.2 (test build)** — download `H3MP2-0.10.2.zip` from [Releases](../../releases).
 0.10.0 fixed what the first game by two real players turned up and added the H3MP2 app and the first step
-of a shared raid; 0.10.1 makes the shared raid sturdier and prepares shared enemies. This version has not
+of a shared raid; 0.10.1 makes the shared raid sturdier and prepares shared enemies; 0.10.2 makes the app guard the
+game's files better. This version has not
 been played in the headset yet. Notes for every version are in [docs/releases](docs/releases).
 
 ## Features
@@ -50,7 +51,7 @@ each other, voice (use Discord). Money, storage and progress stay personal.
 
 Full guide: **[INSTALL_EN.md](INSTALL_EN.md)** · [Инструкция (RU)](INSTALL.md)
 
-1. Unpack `H3MP2-0.10.1.zip` and run **`H3MP2-Setup.exe`**. It installs the **H3MP2 app** (Start menu
+1. Unpack `H3MP2-0.10.2.zip` and run **`H3MP2-Setup.exe`**. It installs the **H3MP2 app** (Start menu
    and Desktop shortcuts, no admin rights).
 2. Close Venture and press **"Install"**. The app finds the game and Venture on any drive, adds the mod
    loader to **your own** copy of the game and installs the mod (on Venture 0.3+ into the Mods tab).
