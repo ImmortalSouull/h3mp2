@@ -3,18 +3,17 @@
 *Русский: [README.ru.md](README.ru.md)*
 
 A multiplayer mod for **Hot Dogs, Horseshoes & Hand Grenades 2** (Quest build, played on PC through
-**Venture**): two players see each other at the base, shoot, throw grenades and hand items over.
+**Venture**): players see each other at the base and in a shared raid, shoot, throw grenades and hand items over.
 
 > The mod was made with AI (Claude) under the author's direction and tested by the author. It is not
 > affiliated with the game's developers. No game files are stored or distributed here: a release contains
-> the mod, a small dedicated server and a setup program that adds the mod loader to your own copy of the
+> the mod, a small dedicated server and the H3MP2 app, which adds the mod loader to your own copy of the
 > game.
 
 **Current version: 0.10.1 (test build)** — download `H3MP2-0.10.1.zip` from [Releases](../../releases).
 0.10.0 fixed what the first game by two real players turned up and added the H3MP2 app and the first step
 of a shared raid; 0.10.1 makes the shared raid sturdier and prepares shared enemies. This version has not
-been played in the headset yet. Notes for every version are
-in [docs/releases](docs/releases).
+been played in the headset yet. Notes for every version are in [docs/releases](docs/releases).
 
 ## Features
 
@@ -29,7 +28,7 @@ in [docs/releases](docs/releases).
   personal.
 - **Shared raid (first step):** when one player starts a raid, the others' next raid goes to the same
   level with the same seed and weather. Everyone keeps their own loadout and extraction.
-- In-game notices (who joined, connection, item received) and a status panel on your left wrist (server
+- In-game notices (who joined, connection, item received, raid) and a status panel on your left wrist (server
   and players). Both can be turned off in the app.
 - Reconnects by itself within 5–10 seconds if the connection or the server drops.
 - The H3MP2 app installs the mod into Venture, shows versions and updates, runs the server and finds
