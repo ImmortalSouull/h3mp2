@@ -3,7 +3,7 @@ A multiplayer mod for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build
 
 [color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a small dedicated server and the H3MP2 app that adds the mod loader to your own copy of the game.[/color]
 
-[b]Current version: 0.10.3 (pre-release, checked with bot players, not yet in the headset)[/b] — download [i]H3MP2-0.10.3.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url]. Notes for every version are in [url=https://github.com/ImmortalSouull/h3mp2/tree/main/docs/releases]docs/releases[/url].
+[b]Current version: 0.10.4 (pre-release, checked with bot players, not yet in the headset)[/b] — download [i]H3MP2-0.10.4.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url]. Notes for every version are in [url=https://github.com/ImmortalSouull/h3mp2/tree/main/docs/releases]docs/releases[/url].
 
 [size=4][b]What it does[/b][/size]
 [list]
