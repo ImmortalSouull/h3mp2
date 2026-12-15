@@ -1,8 +1,5 @@
 # Installing H3MP2 (Venture on PC)
 
-> **H3MP2 is still in development — files are not distributed yet.** This guide is for the first release;
-> there is nothing to download for now.
-
 *Русская версия: [INSTALL.md](INSTALL.md).*
 
 **In short:** both players unpack the archive and run `H3VR2-Mod-Manager-H3MP2-Setup.exe` → press
@@ -13,27 +10,25 @@ the code on the **"Play"** page → both start the game.
 > - Works only in **Venture** on PC. The patched game will not run on a real Quest.
 > - Every player needs **their own purchased** H3VR2 in Venture. This repository contains no game files.
 >   The app changes only your own copy on your own PC; never share it.
-> - Built for game version **20261204F** (folder `200584` in Venture). Both players need the same game
->   version and H3MP2 0.12.0 (shared enemies changed the network: 0.11.x and older do not play with it).
+> - Built for game version **20261210B** (folder `200596` in Venture) and **Venture 0.3.0**. Every player needs
+>   the same game version and H3MP2 1.0.0 (the game warns when players have different versions).
 
 ## 1. Download
 
-`H3MP2-0.12.0.zip` in [Releases](../../releases) → **Assets**. Both players need the same version.
-(`H3VR2-Mod-Manager-0.12.0.zip` there is the clean mod manager without H3MP2, for single-player mods.)
+`H3MP2-1.0.0.zip` in [Releases](../../releases/latest) → **Assets**. Every player needs the same version.
 
-Already have the H3MP2 app 0.10.x? Then nothing to download: "Status" → "Update". The app becomes H3VR2 Mod
-Manager by itself, keeps your settings, removes the old program and puts the new loader in.
-
-| File | What it is |
+| File in the zip | What it is |
 |---|---|
-| `H3VR2-Mod-Manager-H3MP2-Setup.exe` | H3VR2 Mod Manager with H3MP2 and Cursed built in: loader, mods, server, connecting, settings |
-| `h3mp2.qmod` | the mod itself (the app installs it; the file is for installing by hand) |
-| `h3mp_node.exe` | windowless server (for a separate server PC) and connection check |
-| `Start server.bat`, `Check connection.bat` | the same through `h3mp_node.exe`, without the app |
-| `Restore original game.bat` | get the original game back without the app |
-| `H3MP2-Console.exe` | console install (the same as "Install", for when the window does not open) |
-| `ПРОЧТИ.txt`, `README_EN.txt` | short guide |
-| `Что проверить.txt` | plan for the first game together (Russian) |
+| `H3VR2-Mod-Manager-H3MP2-Setup.exe` | H3VR2 Mod Manager with H3MP2 and Cursed inside: loader, mods, server, connecting, settings |
+| `ПРОЧТИ.txt`, `README_EN.txt` | short guide (Russian, English) |
+| `LICENSE.txt`, `THIRD_PARTY_NOTICES.txt` | license and third-party parts |
+
+The server, the connection check and restoring the original game are all in the program. `h3mp2.qmod` next to
+the zip under Assets is the mod alone, for players who already have
+[H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager): open it with the program ("Add mod").
+
+Already have an older H3MP2 test build or the H3MP2 app 0.10.x? Press "Update" in it, or just run the new setup
+over it: your settings stay.
 
 ## 2. Install the app and the mod
 
@@ -123,14 +118,19 @@ The file is in `%LOCALAPPDATA%\Venture\data\users\<id>\com.rustltd.h3vr2\externa
 | `slowmo` | `1` | slowmotion slows everyone |
 | `raid` | `1` | shared raid: follow whoever starts a raid first |
 | `notify`, `wristmenu` | `1` | notices in front of you, H3MP2 block in the wrist menu |
+| `pvp` | `1` | friendly fire: other players' bullets hurt you |
 | `pvp_melee` | `1` | melee weapons hurt other players (together with `pvp`) |
+| `pvp_grenades` | `1` | other players' grenades hurt you (together with `pvp`) |
 | `melee_damage` | `100` | strength of melee blows at players, % (25–300) |
 | `enemy_hearing` | `1` | enemies hear the other players' shots and blasts |
 | `level_sync` | `1` | shared doors, laser grids, alarm and broken things on a level |
-| `loot_sync` | `1` | shared raid loot: a level item one player takes is gone for everybody (0.14.0) |
-| `enemy_health` | `100` | health of raid enemies, % (50–300) (0.14.0) |
-| `damage_taken` | `100` | all the damage players take, % (25–300) (0.14.0) |
+| `loot_sync` | `1` | shared raid loot: a level item one player takes is gone for everybody |
+| `enemy_health` | `100` | health of raid enemies, % (50–300) |
+| `damage_taken` | `100` | all the damage players take, % (25–300) |
 | `labels`, `clothes` | `1` | nicknames above players, other players' clothes (personal) |
+| `nick_color` | — | the colour of your nickname for the others, `#rrggbb` (empty = white) |
+| `nick_colors` | `1` | show the others' nickname colours (personal) |
+| `menu_accent` | — | the wrist menu's highlight colour, `#rrggbb` (empty = the usual blue; personal) |
 | `lang` | `en` | language of the in-game texts: `ru`, `en`, `pl`, `de`, `es` |
 | `sentry` | `1` | diagnostic reports to the author |
 
@@ -149,8 +149,8 @@ passes it on to [Sentry](https://sentry.io) (stored in the EU). On receipt Sentr
 and city of the server PC; the address itself is not kept. The app sends its own errors the same way
 (with the mod, game and Venture versions; paths with your user name are hidden).
 
-Turn it off for yourself — "Options" → "Send diagnostic reports to the author" (writes `sentry=0`). Turn it
-off on the server for everyone — add `--reports 0` to the command in `Start server.bat`.
+Turn it off for yourself — "Options" → "Send diagnostic reports to the author" (writes `sentry=0`). When the
+host turns it off, the server started in their window passes on nobody's reports.
 
 ## Removing the mod
 
@@ -160,6 +160,12 @@ Apps → H3VR2 Mod Manager → Uninstall", which offers the same. The `h3mp2.cfg
 
 ## Problems
 
-Send the game log ("Help" → "Game logs", file `runtime-com.rustltd.h3vr2.log`) with a short description
-of what happened and roughly when: [Issues](../../issues) or Discord **immortal_souul**. The app's own
-log: "Help" → "Launcher logs".
+H3VR2 Mod Manager → **"Tools"** → **"Check"** finds most installation problems and fixes them ("Fix").
+For a bug report: "Tools" → **"Collect and save…"** puts the game and program logs
+into one file. Send it with a short description of what happened and roughly when: [Issues](../../issues) or
+Discord **immortal_souul**.
+
+## License
+
+H3MP2 and H3VR2 Mod Manager are closed source, all rights reserved © 2026 ImmortalSouull: see
+[LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

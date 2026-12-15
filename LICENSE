@@ -1,7 +1,7 @@
-H3MP2 (multiplayer mod for H3VR2)
+H3VR2 Mod Manager and H3MP2 (mod manager and multiplayer mod for H3VR2)
 Copyright (c) 2026 ImmortalSouull. All rights reserved.
 
-This mod (the "Software") is NOT open source. It is offered free of charge for personal use under the
+H3VR2 Mod Manager, H3MP2 and the mods built into them (the "Software") are NOT open source. It is offered free of charge for personal use under the
 terms below. These terms apply to every version released from 7 December 2026 on.
 
 OFFICIAL SOURCES
@@ -13,7 +13,7 @@ A copy obtained anywhere else is not authorized by the author.
 YOU MAY
   1. Download, install and use the Software for personal, non-commercial play.
   2. Show the Software in videos, streams, screenshots and posts (monetized ones included), on the
-     condition that the description, stream panel or post states the mod's full name ("H3MP2"),
+     condition that the description, stream panel or post states the full name ("H3VR2 Mod Manager" or "H3MP2"),
      its author (ImmortalSouull) and a link to the official page it was downloaded from
      (GitHub or Nexus Mods).
   3. Add the Software to Nexus Mods Collections that download it from its official Nexus Mods page.
@@ -30,7 +30,8 @@ Permission requests: Discord - immortal_souul.
 
 THIRD-PARTY COMPONENTS
 Components made by others that are shipped with the Software are not covered by this license and remain
-under their own licenses, listed in THIRD_PARTY_NOTICES.txt. The game itself belongs to its owners; the
+under their own licenses, listed in THIRD_PARTY_NOTICES.txt. Mods by other authors that a user installs
+with H3VR2 Mod Manager belong to their authors and are not part of the Software. The game itself belongs to its owners; the
 Software contains no game files. The installer modifies only the user's own copy of the game, on the
 user's own PC; the result must not be shared.
 
