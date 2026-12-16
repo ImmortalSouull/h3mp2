@@ -6,11 +6,11 @@ A co-op and PvP multiplayer mod for **Hot Dogs, Horseshoes & Hand Grenades 2** (
 through **Venture**): you and your friends see each other at the base and in the same raid. You fight the same
 enemies, shoot, throw grenades, hand items to each other and split the loot.
 
-**Current version: 1.0.0**, the first release. Download it from [Releases](../../releases/latest):
+**Current version: 1.0.1.** Download it from [Releases](../../releases/latest):
 
 | File | What it is |
 |---|---|
-| `H3MP2-1.0.0.zip` | **H3VR2 Mod Manager with H3MP2 and Cursed inside**: one installer, the easiest way |
+| `H3MP2-1.0.1.zip` | **H3VR2 Mod Manager with H3MP2 and Cursed inside**: one installer, the easiest way |
 | `h3mp2.qmod` | the mod only, for players who already have [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager) |
 
 > The mod was made with AI (Claude) under the author's direction and tested by the author and testers. It is
@@ -100,7 +100,7 @@ app that does the setup in one click and is a general mod manager for H3VR2 in V
 |---|---|
 | Game | your own purchased H3VR2, version **20261210B** (folder `200596` in Venture); a new game version needs a new mod build |
 | Platform | **Venture 0.3.0** on a Windows PC, headset through SteamVR. A modded game does not run on a standalone Quest |
-| Players | every player needs H3MP2 1.0.0 and their own copy of the game |
+| Players | every player needs H3MP2 1.0.1 and their own copy of the game |
 | Other mods | [Cursed](https://github.com/ImmortalSouull/h3vr2-cursed) is included and works together with H3MP2 |
 
 No game files are stored or distributed here. H3VR2 Mod Manager only swaps the game's `libmain.so` in **your
@@ -111,7 +111,7 @@ game's code or license checks. Everyone makes their own modded copy.
 
 Full guide: **[INSTALL_EN.md](INSTALL_EN.md)** · [Инструкция (RU)](INSTALL.md)
 
-1. Unpack `H3MP2-1.0.0.zip` and run **`H3VR2-Mod-Manager-H3MP2-Setup.exe`** (Windows may warn about an unknown
+1. Unpack `H3MP2-1.0.1.zip` and run **`H3VR2-Mod-Manager-H3MP2-Setup.exe`** (Windows may warn about an unknown
    publisher: "More info" → "Run anyway").
 2. Close Venture and press **"Install loader and H3MP2"**.
 3. One player: **"Host"** page → **"Start server"** → send the code. The other: **"Play"** page → paste the
@@ -136,7 +136,7 @@ Open an [issue](../../issues) or write on Discord **immortal_souul**. Attach the
 
 ## Release notes
 
-[docs/releases/v1.0.0.md](docs/releases/v1.0.0.md) (and every earlier version in [docs/releases](docs/releases)).
+[docs/releases/v1.0.1.md](docs/releases/v1.0.1.md) (and every earlier version in [docs/releases](docs/releases)).
 
 ## How this mod was made
 
