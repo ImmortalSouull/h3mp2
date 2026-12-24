@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "mod": {
-    "version": "1.0.1",
-    "asset": "H3MP2-1.0.1.zip",
-    "sha256": "4f0968dc59ae0a32230a3220636dd6cc53a95182a74c79d5b2498639820c7555"
+    "version": "1.2.0",
+    "asset": "H3MP2-1.2.0.zip",
+    "sha256": "d09cfa6f688dc2736152cf8a7fcf6f14b32c7c42513519b71275683564d92a1f"
   },
   "game": {
-    "versionName": "20261210B",
-    "versionCode": "200596",
-    "newest": "20261210B",
-    "newestCode": "200596"
+    "versionName": "20261215C",
+    "versionCode": "200599",
+    "newest": "20261215C",
+    "newestCode": "200599"
   },
   "venture": {
-    "stable": "0.2.5.1",
-    "alpha": "0.3.0-alpha.19",
+    "stable": "0.3.2.4",
+    "alpha": "",
     "download": "https://venture-emu.org/",
     "releases": "https://github.com/Villagers654/Venture/releases"
   },
   "manager": {
-    "version": "1.1.5",
-    "asset": "H3VR2-Mod-Manager-1.1.5.zip",
-    "sha256": "6fed73cafa3f41893f98ebbb022aa221340294e65808630ef459c9093dc0ee5f"
+    "version": "1.3.0",
+    "asset": "H3VR2-Mod-Manager-1.3.0.zip",
+    "sha256": "70a47e792521e67ee7215275da294be4306d55424015bcb0da89f83667ea0be9"
   }
 }
