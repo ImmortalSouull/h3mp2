@@ -1,9 +1,9 @@
 [size=5][b]H3MP2 - multiplayer for H3VR2[/b][/size]
-Co-op and PvP multiplayer for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build, played on PC through [b]Venture[/b]). You and your friends see each other at the base and in the same raid, fight the same enemies, shoot, throw grenades, hand items to each other and split the loot.
+Co-op and PvP multiplayer for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (on a Windows PC, through [b]Venture[/b] or [b]RETUBED[/b]). You and your friends see each other at the base and in the same raid, fight the same enemies, shoot, throw grenades, hand items to each other and split the loot.
 
 [color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author and testers. It is not affiliated with the game's developers. No game files are stored or distributed here.[/color]
 
-[b]Current version: 1.0.0[/b] - the first release. Two files: [b]Mod Manager with H3MP2[/b] (one installer with H3MP2 and Cursed inside, easiest) or [b]H3MP2 - mod only (.qmod)[/b] for players who already have the [b]H3VR2 Mod Manager[/b]. Also on [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
+[b]Current version: 1.2.0[/b] - now also for RETUBED: a new menu on the wrist, every guard of a raid is shared, take a gun out of another player's hands or help with their magazine and bolt, no more hitch every second in raids. Two files: [b]Mod Manager with H3MP2[/b] (one installer with H3MP2 and Cursed inside, easiest) or [b]H3MP2 - mod only (.qmod)[/b] for players who already have the [b]H3VR2 Mod Manager[/b]. Also on [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
 
 [size=4][b]Players[/b][/size]
 [list]
@@ -12,14 +12,14 @@ Co-op and PvP multiplayer for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the
 [*]Shots with sound and muzzle flash, bullets that hit, cases flying out of the ejection port
 [*]Grenades: the pulled pin and the flying lever are seen by everyone, the blast hurts players nearby
 [*][b]Hand things over:[/b] close your hand on the other player's item and the real item moves into your hand; coins too, into your own ATM
-[*]Blood and wounds where a player was hit; friendly fire, grenades and melee between players are rules of the server
+[*]Blood and wounds where a player was hit (in RETUBED only the wounds so far); friendly fire, grenades and melee between players are rules of the server
 [/list]
 
 [size=4][b]Shared raids[/b][/size]
 [list]
 [*]Start a raid together or follow a friend: the same level, seed and weather for everybody; everyone goes where they like
 [*][b]Shared enemies[/b] that see, hear and attack every player; a kill by anybody counts for all
-[*]Shared drones, turrets, mines, health pickups, doors, laser grids, the alarm, locks, keycard readers and trapped prisoners
+[*]Shared drones, turrets, mines, health pickups, doors, laser grids, the alarm, locks and keycard readers; a prisoner one player frees is free for all
 [*][b]Shared loot:[/b] what one player takes is gone for the others; broken things stay broken
 [*]The raid goes on when its leader leaves; a long level load does not drop you
 [*][b]Slow-motion for everybody[/b] when one player takes the power-up
@@ -28,7 +28,7 @@ Co-op and PvP multiplayer for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the
 
 [size=4][b]Settings right in the game[/b][/size]
 [list]
-[*]A menu on your wrist: server, players, ping, version, and every setting - rest a fingertip on a line to change it
+[*]A panel above the game's wrist menu: server, ping, players and where they are, and every setting - rest a fingertip on a line to change it. Two looks: grey, or like the entrance of a bunker
 [*]Everything applies in a running game, no restarts; the host's settings are the server's rules for everybody
 [*]Short in-game notices, and a clear warning when players run different H3MP2 versions
 [/list]
@@ -43,11 +43,11 @@ Co-op and PvP multiplayer for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the
 
 [size=4][b]Requirements[/b][/size]
 [list]
-[*]Your own purchased copy of H3VR2, game version [b]20261210B[/b], in [b]Venture 0.3.0[/b] on a Windows PC
-[*][b]PC / Venture only[/b] - it does not run on a standalone Quest
-[*]Every player needs H3MP2 1.0.0 and their own copy of the game
+[*]Your own purchased copy of H3VR2, game version [b]20261215C[/b], in [b]Venture 0.3.0[/b] or [b]RETUBED[/b] on a Windows PC
+[*][b]PC only (Venture or RETUBED)[/b] - it does not run on a standalone Quest
+[*]Every player needs H3MP2 1.2.0 and their own copy of the game
 [*]For the mod-only file: the [b]H3VR2 Mod Manager[/b] (its own page here on Nexus and [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]on GitHub[/url])
-[*]Works together with our other H3VR2 mods ([b]Cursed[/b] is included, Hands of a Pro)
+[*]Works together with our other H3VR2 mods: [b]Cursed[/b] (included) and Hands of a Pro
 [/list]
 
 [size=4][b]Installation[/b][/size]
@@ -63,28 +63,26 @@ The mod and the Mod Manager send error reports (log lines, no game files or acco
 
 [size=4][b]Known limits[/b][/size]
 [list]
-[*]Relay boxes in raids: pulling or inserting a relay is not shared yet
-[*]Some items that stand in the base (horseshoes, the pipe wrench...) are not shown in the other player's hand
-[*]Raid cases and plastic containers cannot be handed over; hand over what is inside
-[*]Tied to game version 20261210B: after a game update a new build is needed (the Mod Manager tells you)
+[*]Raid cases and plastic boxes stay where they are (so it is in the game) and cannot be handed over; hand over what is inside
+[*]Tied to game version 20261215C: after a game update a new build is needed (the Mod Manager tells you)
 [/list]
 
 [size=4][b]Bugs[/b][/size]
 Use the Bugs tab or the comments, or Discord [b]immortal_souul[/b]. Please attach the logs: Mod Manager - [b]Tools[/b] - [b]Collect and save...[/b], and say roughly when it happened.
 
 [size=4][b]How this mod was made (how AI was used)[/b][/size]
-The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I decided what the mod must do and how co-op works (what is shared and what stays personal), and every version was tested in the headset by me and by testers, with logs and videos after every session. The AI wrote the C++ mod, the network protocol and the Mod Manager, analysed the game's code to find what to hook, and fixed what we found in testing. No AI-generated art, models, textures or audio are included; images and videos are from our own gameplay.
+The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I decided what the mod must do and how co-op works (what is shared and what stays personal), and every version was tested in the headset by me and by testers, with logs and videos after every session. The AI wrote the C++ mod, the network protocol and the Mod Manager, analysed the game's code to find what to hook, and fixed what we found in testing. No AI-generated art, models, textures or audio are included (the wrist menu is drawn by the mod's own code); images and videos are from our own gameplay.
 
 [size=4][b]License[/b][/size]
 © 2026 ImmortalSouull. All rights reserved - this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3mp2]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
 [size=5][b]H3MP2 - мультиплеер для H3VR2[/b][/size]
-Кооператив и PvP для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest-версия, в которую играют на ПК через [b]Venture[/b]). Вы с друзьями видите друг друга на базе и в одном рейде, бьётесь с одними и теми же врагами, стреляете, кидаете гранаты, передаёте друг другу вещи и делите добычу.
+Кооператив и PvP для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (на ПК с Windows, через [b]Venture[/b] или [b]RETUBED[/b]). Вы с друзьями видите друг друга на базе и в одном рейде, бьётесь с одними и теми же врагами, стреляете, кидаете гранаты, передаёте друг другу вещи и делите добычу.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором и тестерами. Он не связан с разработчиками игры. Здесь не хранятся и не распространяются файлы игры.[/color]
 
-[b]Текущая версия: 1.0.0[/b] - первый релиз. Два файла: [b]Mod Manager with H3MP2[/b] (один установщик, внутри H3MP2 и Cursed, проще всего) или [b]H3MP2 - mod only (.qmod)[/b] для тех, у кого уже есть [b]H3VR2 Mod Manager[/b]. Также на [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
+[b]Текущая версия: 1.2.0[/b] - теперь и для RETUBED: новое меню на руке, все охранники рейда общие, можно выхватить оружие из рук другого игрока или помочь с его магазином и затвором, нет рывка раз в секунду в рейдах. Два файла: [b]Mod Manager with H3MP2[/b] (один установщик, внутри H3MP2 и Cursed, проще всего) или [b]H3MP2 - mod only (.qmod)[/b] для тех, у кого уже есть [b]H3VR2 Mod Manager[/b]. Также на [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
 
 [size=4][b]Игроки[/b][/size]
 [list]
@@ -93,14 +91,14 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 [*]Выстрелы со звуком и вспышкой, пули попадают, гильзы вылетают из окна затвора
 [*]Гранаты: выдернутую чеку и отлетающий рычаг видят все, взрыв ранит игроков рядом
 [*][b]Передача рукой:[/b] сожмите руку на предмете другого игрока - настоящий предмет перейдёт к вам в руку; монеты тоже, в ваш банкомат
-[*]Кровь и раны там, куда попали; урон по своим, гранаты и ближний бой между игроками - правила сервера
+[*]Кровь и раны там, куда попали (в RETUBED пока только раны); урон по своим, гранаты и ближний бой между игроками - правила сервера
 [/list]
 
 [size=4][b]Общие рейды[/b][/size]
 [list]
 [*]Начните рейд вместе или идите за другом: у всех один уровень, сид и погода; по уровню каждый ходит где хочет
 [*][b]Общие враги[/b] видят, слышат и атакуют каждого; убийство засчитывается всем
-[*]Общие дроны, турели, мины, аптечки, двери, лазерные решётки, тревога, замки, считыватели карт и запертые пленники
+[*]Общие дроны, турели, мины, аптечки, двери, лазерные решётки, тревога, замки и считыватели карт; пленник, которого освободил один, свободен у всех
 [*][b]Общая добыча:[/b] что взял один, у остальных пропадает; сломанное сломано у всех
 [*]Рейд продолжается, когда лидер вышел; долгая загрузка уровня не выкидывает с сервера
 [*][b]Замедление времени для всех[/b], когда бонус берёт один
@@ -109,7 +107,7 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 
 [size=4][b]Настройки прямо в игре[/b][/size]
 [list]
-[*]Меню на руке: сервер, игроки, пинг, версия и все настройки - задержите палец на строке, чтобы изменить
+[*]Панель над меню игры на руке: сервер, пинг, игроки и где они, все настройки - задержите палец на строке, чтобы изменить. Два вида: серый и как вход в бункер
 [*]Всё применяется в запущенной игре, без перезапуска; настройки хоста - правила сервера для всех
 [*]Короткие уведомления в игре и понятное предупреждение, если у игроков разные версии H3MP2
 [/list]
@@ -124,11 +122,11 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 
 [size=4][b]Требования[/b][/size]
 [list]
-[*]Своя купленная H3VR2 версии [b]20261210B[/b] в [b]Venture 0.3.0[/b] на ПК с Windows
-[*][b]Только ПК / Venture[/b] - на самом Quest не работает
-[*]У всех игроков H3MP2 1.0.0 и своя копия игры
+[*]Своя купленная H3VR2 версии [b]20261215C[/b] в [b]Venture 0.3.0[/b] или [b]RETUBED[/b] на ПК с Windows
+[*][b]Только ПК (Venture или RETUBED)[/b] - на самом Quest не работает
+[*]У всех игроков H3MP2 1.2.0 и своя копия игры
 [*]Для файла «mod only»: [b]H3VR2 Mod Manager[/b] (отдельная страница здесь на Nexus и [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]на GitHub[/url])
-[*]Работает с другими нашими модами для H3VR2 ([b]Cursed[/b] уже внутри, Hands of a Pro)
+[*]Работает с другими нашими модами для H3VR2: [b]Cursed[/b] (уже внутри) и Hands of a Pro
 [/list]
 
 [size=4][b]Установка[/b][/size]
@@ -144,17 +142,15 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 
 [size=4][b]Известные ограничения[/b][/size]
 [list]
-[*]Релейные коробки в рейде: вынуть или вставить реле - пока не общее
-[*]Некоторые предметы, которые стоят на базе (подковы, газовый ключ...), не видны в руке другого игрока
-[*]Рейдовые кейсы и пластиковые контейнеры нельзя передать; передавайте то, что внутри
-[*]Мод привязан к версии игры 20261210B: после обновления игры нужна новая сборка (Mod Manager скажет)
+[*]Рейдовые кейсы и пластиковые коробки стоят на своём месте (так в самой игре), передать их нельзя; передавайте то, что внутри
+[*]Мод привязан к версии игры 20261215C: после обновления игры нужна новая сборка (Mod Manager скажет)
 [/list]
 
 [size=4][b]Баги[/b][/size]
 Вкладка Bugs, комментарии или Discord [b]immortal_souul[/b]. Приложите логи: Mod Manager - [b]Сервис[/b] - [b]Собрать и сохранить...[/b], и напишите, примерно когда это случилось.
 
 [size=4][b]Как сделан этот мод (как использовался ИИ)[/b][/size]
-Код мода написан ИИ-ассистентом [b]Claude[/b] (Anthropic) под моим руководством. Я решал, что мод должен делать и как устроен кооператив (что общее, а что личное), а каждую версию проверяли в шлеме я и тестеры, с логами и видео после каждой игры. ИИ написал мод на C++, сетевой протокол и Mod Manager, разобрал код игры, чтобы найти, что перехватить, и исправлял найденное в тестах. Сгенерированных ИИ рисунков, моделей, текстур и звуков нет; картинки и видео - из нашей собственной игры.
+Код мода написан ИИ-ассистентом [b]Claude[/b] (Anthropic) под моим руководством. Я решал, что мод должен делать и как устроен кооператив (что общее, а что личное), а каждую версию проверяли в шлеме я и тестеры, с логами и видео после каждой игры. ИИ написал мод на C++, сетевой протокол и Mod Manager, разобрал код игры, чтобы найти, что перехватить, и исправлял найденное в тестах. Сгенерированных ИИ рисунков, моделей, текстур и звуков нет (меню на руке рисует код самого мода); картинки и видео - из нашей собственной игры.
 
 [size=4][b]Лицензия[/b][/size]
 © 2026 ImmortalSouull. Все права защищены - это [b]не open source[/b]. Мод выкладывается только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3mp2]GitHub[/url]. Можно играть, показывать в видео и стримах (указав название мода, автора ImmortalSouull и страницу, откуда скачали, со ссылкой) и добавлять в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода - только с моего разрешения, Discord: [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -162,11 +158,11 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 
 [spoiler=Polski]
 [size=5][b]H3MP2 - tryb wieloosobowy dla H3VR2[/b][/size]
-Kooperacja i PvP w [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Questa, w którą gra się na PC przez [b]Venture[/b]). Ty i znajomi widzicie się w bazie i w tym samym rajdzie, walczycie z tymi samymi wrogami, strzelacie, rzucacie granaty, podajecie sobie przedmioty i dzielicie łup.
+Kooperacja i PvP w [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (na PC z Windows, przez [b]Venture[/b] lub [b]RETUBED[/b]). Ty i znajomi widzicie się w bazie i w tym samym rajdzie, walczycie z tymi samymi wrogami, strzelacie, rzucacie granaty, podajecie sobie przedmioty i dzielicie łup.
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) pod kierunkiem autora i był testowany przez autora i testerów. Nie jest powiązany z twórcami gry. Nie ma tu żadnych plików gry.[/color]
 
-[b]Aktualna wersja: 1.0.0[/b] - pierwsze wydanie. Dwa pliki: [b]Mod Manager with H3MP2[/b] (jeden instalator z H3MP2 i Cursed w środku, najprościej) albo [b]H3MP2 - mod only (.qmod)[/b] dla tych, którzy mają już [b]H3VR2 Mod Manager[/b]. Także na [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
+[b]Aktualna wersja: 1.2.0[/b] - teraz także dla RETUBED: nowe menu na nadgarstku, wszyscy strażnicy rajdu są wspólni, można wyrwać broń z rąk drugiego gracza albo pomóc mu z magazynkiem i zamkiem, bez przycięcia co sekundę w rajdach. Dwa pliki: [b]Mod Manager with H3MP2[/b] (jeden instalator z H3MP2 i Cursed w środku, najprościej) albo [b]H3MP2 - mod only (.qmod)[/b] dla tych, którzy mają już [b]H3VR2 Mod Manager[/b]. Także na [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
 
 [size=4][b]Gracze[/b][/size]
 [list]
@@ -175,14 +171,14 @@ Kooperacja i PvP w [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Ques
 [*]Strzały z dźwiękiem i błyskiem, trafiające pociski, łuski wylatujące z okna wyrzutowego
 [*]Granaty: wyciągniętą zawleczkę i odlatującą łyżkę widzą wszyscy, wybuch rani graczy w pobliżu
 [*][b]Podawanie z ręki do ręki:[/b] zaciśnij dłoń na przedmiocie drugiego gracza, a prawdziwy przedmiot trafi do twojej ręki; monety też, do twojego bankomatu
-[*]Krew i rany w miejscu trafienia; ogień przyjacielski, granaty i walka wręcz między graczami to zasady serwera
+[*]Krew i rany w miejscu trafienia (w RETUBED na razie tylko rany); ogień przyjacielski, granaty i walka wręcz między graczami to zasady serwera
 [/list]
 
 [size=4][b]Wspólne rajdy[/b][/size]
 [list]
 [*]Zacznijcie rajd razem albo idź za znajomym: ten sam poziom, ziarno i pogoda dla wszystkich; każdy chodzi, gdzie chce
 [*][b]Wspólni wrogowie[/b] widzą, słyszą i atakują każdego gracza; zabójstwo liczy się wszystkim
-[*]Wspólne drony, wieżyczki, miny, apteczki, drzwi, siatki laserowe, alarm, zamki, czytniki kart i uwięzieni jeńcy
+[*]Wspólne drony, wieżyczki, miny, apteczki, drzwi, siatki laserowe, alarm, zamki i czytniki kart; jeniec uwolniony przez jednego gracza jest wolny u wszystkich
 [*][b]Wspólny łup:[/b] co wziął jeden, znika u innych; zniszczone zostaje zniszczone
 [*]Rajd trwa dalej, gdy lider wyjdzie; długie ładowanie poziomu nie wyrzuca z serwera
 [*][b]Spowolnienie czasu dla wszystkich[/b], gdy jeden gracz weźmie bonus
@@ -191,7 +187,7 @@ Kooperacja i PvP w [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Ques
 
 [size=4][b]Ustawienia w samej grze[/b][/size]
 [list]
-[*]Menu na nadgarstku: serwer, gracze, ping, wersja i wszystkie ustawienia - przytrzymaj palec na linii, by ją zmienić
+[*]Panel nad menu gry na nadgarstku: serwer, ping, gracze i gdzie są, wszystkie ustawienia - przytrzymaj palec na linii, by ją zmienić. Dwa wyglądy: szary albo jak wejście do bunkra
 [*]Wszystko działa w uruchomionej grze, bez restartu; ustawienia hosta to zasady serwera dla wszystkich
 [*]Krótkie powiadomienia w grze i jasne ostrzeżenie, gdy gracze mają różne wersje H3MP2
 [/list]
@@ -206,11 +202,11 @@ Kooperacja i PvP w [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Ques
 
 [size=4][b]Wymagania[/b][/size]
 [list]
-[*]Własna kupiona kopia H3VR2, wersja gry [b]20261210B[/b], w [b]Venture 0.3.0[/b] na PC z Windows
-[*][b]Tylko PC / Venture[/b] - nie działa na samym Queście
-[*]Każdy gracz potrzebuje H3MP2 1.0.0 i własnej kopii gry
+[*]Własna kupiona kopia H3VR2, wersja gry [b]20261215C[/b], w [b]Venture 0.3.0[/b] lub [b]RETUBED[/b] na PC z Windows
+[*][b]Tylko PC (Venture lub RETUBED)[/b] - nie działa na samym Queście
+[*]Każdy gracz potrzebuje H3MP2 1.2.0 i własnej kopii gry
 [*]Do pliku „mod only”: [b]H3VR2 Mod Manager[/b] (osobna strona tutaj na Nexusie i [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]na GitHubie[/url])
-[*]Działa z naszymi innymi modami do H3VR2 ([b]Cursed[/b] jest w środku, Hands of a Pro)
+[*]Działa z naszymi innymi modami do H3VR2: [b]Cursed[/b] (jest w środku) i Hands of a Pro
 [/list]
 
 [size=4][b]Instalacja[/b][/size]
@@ -225,17 +221,15 @@ Mod i Mod Manager wysyłają raporty błędów (linie logu, bez plików gry i da
 
 [size=4][b]Znane ograniczenia[/b][/size]
 [list]
-[*]Skrzynki z przekaźnikami w rajdzie: wyjęcie lub włożenie przekaźnika nie jest jeszcze wspólne
-[*]Niektóre przedmioty stojące w bazie (podkowy, klucz do rur...) nie są widoczne w ręce drugiego gracza
 [*]Rajdowych walizek i plastikowych pojemników nie da się podać; podawaj to, co w środku
-[*]Mod jest związany z wersją gry 20261210B: po aktualizacji gry potrzebna jest nowa wersja (Mod Manager o tym powie)
+[*]Mod jest związany z wersją gry 20261215C: po aktualizacji gry potrzebna jest nowa wersja (Mod Manager o tym powie)
 [/list]
 
 [size=4][b]Błędy[/b][/size]
 Zakładka Bugs, komentarze albo Discord [b]immortal_souul[/b]. Dołącz logi: Mod Manager - [b]Narzędzia[/b] - [b]Zbierz i zapisz...[/b] i napisz, mniej więcej kiedy to się stało.
 
 [size=4][b]Jak powstał ten mod (jak użyto AI)[/b][/size]
-Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja decydowałem, co mod ma robić i jak działa kooperacja (co jest wspólne, a co osobiste), a każdą wersję testowaliśmy w goglach ja i testerzy, z logami i nagraniami po każdej sesji. AI napisało mod w C++, protokół sieciowy i Mod Managera, przeanalizowało kod gry, by znaleźć, co przechwycić, i naprawiało to, co znaleźliśmy w testach. Nie ma tu grafik, modeli, tekstur ani dźwięków wygenerowanych przez AI; obrazy i filmy pochodzą z naszej własnej gry.
+Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja decydowałem, co mod ma robić i jak działa kooperacja (co jest wspólne, a co osobiste), a każdą wersję testowaliśmy w goglach ja i testerzy, z logami i nagraniami po każdej sesji. AI napisało mod w C++, protokół sieciowy i Mod Managera, przeanalizowało kod gry, by znaleźć, co przechwycić, i naprawiało to, co znaleźliśmy w testach. Nie ma tu grafik, modeli, tekstur ani dźwięków wygenerowanych przez AI (menu na nadgarstku rysuje kod samego moda); obrazy i filmy pochodzą z naszej własnej gry.
 
 [size=4][b]Licencja[/b][/size]
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone - ten mod [b]nie jest open source[/b]. Jest publikowany tylko tutaj, na Nexus Mods, i na [url=https://github.com/ImmortalSouull/h3mp2]GitHubie[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i stronę, z której go pobrano, z linkiem) i dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i użycie kodu wymagają mojej zgody - Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url]; komponenty zewnętrzne: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -243,11 +237,11 @@ Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja 
 
 [spoiler=Deutsch]
 [size=5][b]H3MP2 - Mehrspieler für H3VR2[/b][/size]
-Koop und PvP für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version, auf dem PC über [b]Venture[/b] gespielt). Du und deine Freunde seht euch in der Basis und im selben Raid, kämpft gegen dieselben Gegner, schießt, werft Granaten, gebt euch Gegenstände und teilt die Beute.
+Koop und PvP für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (auf einem Windows-PC, über [b]Venture[/b] oder [b]RETUBED[/b]). Du und deine Freunde seht euch in der Basis und im selben Raid, kämpft gegen dieselben Gegner, schießt, werft Granaten, gebt euch Gegenstände und teilt die Beute.
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor und von Testern getestet. Sie steht in keiner Verbindung zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: 1.0.0[/b] - die erste Veröffentlichung. Zwei Dateien: [b]Mod Manager with H3MP2[/b] (ein Installer mit H3MP2 und Cursed, am einfachsten) oder [b]H3MP2 - mod only (.qmod)[/b] für alle, die den [b]H3VR2 Mod Manager[/b] schon haben. Auch auf [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
+[b]Aktuelle Version: 1.2.0[/b] - jetzt auch für RETUBED: ein neues Menü am Handgelenk, alle Wachen eines Raids werden geteilt, einem anderen Spieler die Waffe aus der Hand nehmen oder ihm mit Magazin und Verschluss helfen, kein Ruckeln mehr jede Sekunde in Raids. Zwei Dateien: [b]Mod Manager with H3MP2[/b] (ein Installer mit H3MP2 und Cursed, am einfachsten) oder [b]H3MP2 - mod only (.qmod)[/b] für alle, die den [b]H3VR2 Mod Manager[/b] schon haben. Auch auf [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
 
 [size=4][b]Spieler[/b][/size]
 [list]
@@ -256,14 +250,14 @@ Koop und PvP für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Versi
 [*]Schüsse mit Ton und Mündungsfeuer, Kugeln, die treffen, Hülsen, die aus dem Auswurffenster fliegen
 [*]Granaten: den gezogenen Stift und den wegfliegenden Bügel sehen alle, die Explosion verletzt Spieler in der Nähe
 [*][b]Von Hand zu Hand:[/b] schließe die Hand um den Gegenstand des anderen, und der echte Gegenstand wandert in deine Hand; Münzen auch, in deinen eigenen Automaten
-[*]Blut und Wunden, wo ein Spieler getroffen wurde; Eigenbeschuss, Granaten und Nahkampf zwischen Spielern sind Regeln des Servers
+[*]Blut und Wunden, wo ein Spieler getroffen wurde (in RETUBED bisher nur die Wunden); Eigenbeschuss, Granaten und Nahkampf zwischen Spielern sind Regeln des Servers
 [/list]
 
 [size=4][b]Gemeinsame Raids[/b][/size]
 [list]
 [*]Startet einen Raid zusammen oder folgt einem Freund: dasselbe Level, derselbe Seed und dasselbe Wetter für alle; jeder geht, wohin er will
 [*][b]Gemeinsame Gegner[/b] sehen, hören und greifen jeden Spieler an; ein Kill zählt für alle
-[*]Gemeinsame Drohnen, Geschütztürme, Minen, Medikits, Türen, Lasergitter, Alarm, Schlösser, Kartenleser und gefangene NPCs
+[*]Gemeinsame Drohnen, Geschütztürme, Minen, Medikits, Türen, Lasergitter, Alarm, Schlösser und Kartenleser; ein Gefangener, den ein Spieler befreit, ist bei allen frei
 [*][b]Gemeinsame Beute:[/b] was einer nimmt, ist bei den anderen weg; Kaputtes bleibt kaputt
 [*]Der Raid geht weiter, wenn sein Anführer geht; ein langes Laden des Levels wirft dich nicht vom Server
 [*][b]Zeitlupe für alle[/b], wenn ein Spieler das Power-up nimmt
@@ -272,7 +266,7 @@ Koop und PvP für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Versi
 
 [size=4][b]Einstellungen direkt im Spiel[/b][/size]
 [list]
-[*]Ein Menü am Handgelenk: Server, Spieler, Ping, Version und alle Einstellungen - lege eine Fingerspitze auf eine Zeile, um sie zu ändern
+[*]Eine Tafel über dem Handgelenk-Menü des Spiels: Server, Ping, Spieler und wo sie sind, alle Einstellungen - lege eine Fingerspitze auf eine Zeile, um sie zu ändern. Zwei Looks: grau oder wie der Eingang eines Bunkers
 [*]Alles wirkt im laufenden Spiel, ohne Neustart; die Einstellungen des Hosts sind die Regeln des Servers für alle
 [*]Kurze Hinweise im Spiel und eine klare Warnung, wenn Spieler verschiedene H3MP2-Versionen haben
 [/list]
@@ -287,11 +281,11 @@ Koop und PvP für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Versi
 
 [size=4][b]Voraussetzungen[/b][/size]
 [list]
-[*]Deine eigene gekaufte Kopie von H3VR2, Spielversion [b]20261210B[/b], in [b]Venture 0.3.0[/b] auf einem Windows-PC
-[*][b]Nur PC / Venture[/b] - läuft nicht auf einer eigenständigen Quest
-[*]Jeder Spieler braucht H3MP2 1.0.0 und eine eigene Kopie des Spiels
+[*]Deine eigene gekaufte Kopie von H3VR2, Spielversion [b]20261215C[/b], in [b]Venture 0.3.0[/b] oder [b]RETUBED[/b] auf einem Windows-PC
+[*][b]Nur PC (Venture oder RETUBED)[/b] - läuft nicht auf einer eigenständigen Quest
+[*]Jeder Spieler braucht H3MP2 1.2.0 und eine eigene Kopie des Spiels
 [*]Für die Datei „mod only“: der [b]H3VR2 Mod Manager[/b] (eigene Seite hier auf Nexus und [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]auf GitHub[/url])
-[*]Funktioniert mit unseren anderen H3VR2-Mods ([b]Cursed[/b] ist dabei, Hands of a Pro)
+[*]Funktioniert mit unseren anderen H3VR2-Mods: [b]Cursed[/b] (ist dabei) und Hands of a Pro
 [/list]
 
 [size=4][b]Installation[/b][/size]
@@ -306,17 +300,15 @@ Die Mod und der Mod Manager senden Fehlerberichte (Logzeilen, keine Spieldateien
 
 [size=4][b]Bekannte Einschränkungen[/b][/size]
 [list]
-[*]Relaiskästen in Raids: ein Relais herausziehen oder einsetzen wird noch nicht geteilt
-[*]Manche Gegenstände, die in der Basis stehen (Hufeisen, die Rohrzange...), sind in der Hand des anderen Spielers nicht zu sehen
 [*]Raid-Koffer und Plastikbehälter lassen sich nicht übergeben; gebt weiter, was drin ist
-[*]An die Spielversion 20261210B gebunden: nach einem Spiel-Update ist ein neuer Build nötig (der Mod Manager sagt es dir)
+[*]An die Spielversion 20261215C gebunden: nach einem Spiel-Update ist ein neuer Build nötig (der Mod Manager sagt es dir)
 [/list]
 
 [size=4][b]Fehler[/b][/size]
 Nutze den Bugs-Tab, die Kommentare oder Discord [b]immortal_souul[/b]. Bitte hänge die Logs an: Mod Manager - [b]Werkzeuge[/b] - [b]Sammeln und speichern...[/b], und sag ungefähr, wann es passiert ist.
 
 [size=4][b]Wie diese Mod entstand (wie KI genutzt wurde)[/b][/size]
-Der Code der Mod wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner Leitung geschrieben. Ich habe entschieden, was die Mod können muss und wie der Koop funktioniert (was geteilt wird und was persönlich bleibt), und jede Version wurde von mir und von Testern im Headset getestet, mit Logs und Videos nach jeder Sitzung. Die KI schrieb die C++-Mod, das Netzwerkprotokoll und den Mod Manager, analysierte den Code des Spiels, um zu finden, was abgefangen werden muss, und behob, was wir beim Testen fanden. Es sind keine KI-generierten Grafiken, Modelle, Texturen oder Sounds enthalten; Bilder und Videos stammen aus unserem eigenen Spiel.
+Der Code der Mod wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner Leitung geschrieben. Ich habe entschieden, was die Mod können muss und wie der Koop funktioniert (was geteilt wird und was persönlich bleibt), und jede Version wurde von mir und von Testern im Headset getestet, mit Logs und Videos nach jeder Sitzung. Die KI schrieb die C++-Mod, das Netzwerkprotokoll und den Mod Manager, analysierte den Code des Spiels, um zu finden, was abgefangen werden muss, und behob, was wir beim Testen fanden. Es sind keine KI-generierten Grafiken, Modelle, Texturen oder Sounds enthalten (das Menü am Handgelenk zeichnet der Code der Mod selbst); Bilder und Videos stammen aus unserem eigenen Spiel.
 
 [size=4][b]Lizenz[/b][/size]
 © 2026 ImmortalSouull. Alle Rechte vorbehalten - diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf Nexus Mods und auf [url=https://github.com/ImmortalSouull/h3mp2]GitHub[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (mit Name der Mod, ihrem Autor ImmortalSouull und der Seite, von der du sie geladen hast, mit Link) und zu Nexus-Collections hinzufügen. Re-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis - Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -324,11 +316,11 @@ Der Code der Mod wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner
 
 [spoiler=Español]
 [size=5][b]H3MP2 - multijugador para H3VR2[/b][/size]
-Cooperativo y PvP para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest, jugada en PC con [b]Venture[/b]). Tú y tus amigos os veis en la base y en la misma incursión, lucháis contra los mismos enemigos, disparáis, lanzáis granadas, os pasáis objetos y repartís el botín.
+Cooperativo y PvP para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (en un PC con Windows, con [b]Venture[/b] o [b]RETUBED[/b]). Tú y tus amigos os veis en la base y en la misma incursión, lucháis contra los mismos enemigos, disparáis, lanzáis granadas, os pasáis objetos y repartís el botín.
 
 [color=#9a948e]El mod se hizo con IA (Claude) bajo la dirección del autor y lo probaron el autor y los testers. No está afiliado con los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: 1.0.0[/b] - el primer lanzamiento. Dos archivos: [b]Mod Manager with H3MP2[/b] (un instalador con H3MP2 y Cursed dentro, lo más fácil) o [b]H3MP2 - mod only (.qmod)[/b] para quien ya tiene el [b]H3VR2 Mod Manager[/b]. También en [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
+[b]Versión actual: 1.2.0[/b] - ahora también para RETUBED: un menú nuevo en la muñeca, todos los guardias de una incursión se comparten, quitar el arma de las manos a otro jugador o ayudarle con el cargador y el cerrojo, sin el tirón de cada segundo en las incursiones. Dos archivos: [b]Mod Manager with H3MP2[/b] (un instalador con H3MP2 y Cursed dentro, lo más fácil) o [b]H3MP2 - mod only (.qmod)[/b] para quien ya tiene el [b]H3VR2 Mod Manager[/b]. También en [url=https://github.com/ImmortalSouull/h3mp2/releases]GitHub Releases[/url].
 
 [size=4][b]Jugadores[/b][/size]
 [list]
@@ -337,14 +329,14 @@ Cooperativo y PvP para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 [*]Disparos con sonido y fogonazo, balas que impactan, vainas que salen por la ventana de expulsión
 [*]Granadas: todos ven la anilla sacada y la palanca que sale volando; la explosión hiere a los jugadores cercanos
 [*][b]Pasar objetos de mano en mano:[/b] cierra la mano sobre el objeto del otro jugador y el objeto real pasa a tu mano; las monedas también, a tu propio cajero
-[*]Sangre y heridas donde un jugador recibió el impacto; el fuego amigo, las granadas y el cuerpo a cuerpo entre jugadores son reglas del servidor
+[*]Sangre y heridas donde un jugador recibió el impacto (en RETUBED, de momento solo las heridas); el fuego amigo, las granadas y el cuerpo a cuerpo entre jugadores son reglas del servidor
 [/list]
 
 [size=4][b]Incursiones compartidas[/b][/size]
 [list]
 [*]Empezad una incursión juntos o seguid a un amigo: el mismo nivel, semilla y clima para todos; cada uno va a donde quiere
 [*][b]Enemigos compartidos[/b] que ven, oyen y atacan a todos los jugadores; una baja cuenta para todos
-[*]Drones, torretas, minas, botiquines, puertas, rejillas láser, la alarma, cerraduras, lectores de tarjetas y prisioneros compartidos
+[*]Drones, torretas, minas, botiquines, puertas, rejillas láser, la alarma, cerraduras y lectores de tarjetas compartidos; un prisionero que libera un jugador queda libre para todos
 [*][b]Botín compartido:[/b] lo que coge uno desaparece para los demás; lo roto sigue roto
 [*]La incursión sigue cuando su líder se va; una carga larga del nivel no te echa del servidor
 [*][b]Cámara lenta para todos[/b] cuando un jugador coge el potenciador
@@ -353,7 +345,7 @@ Cooperativo y PvP para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 
 [size=4][b]Ajustes dentro del juego[/b][/size]
 [list]
-[*]Un menú en la muñeca: servidor, jugadores, ping, versión y todos los ajustes - apoya la punta de un dedo en una línea para cambiarla
+[*]Un panel sobre el menú de muñeca del juego: servidor, ping, jugadores y dónde están, y todos los ajustes - apoya la punta de un dedo en una línea para cambiarla. Dos aspectos: gris o como la entrada de un búnker
 [*]Todo se aplica con el juego en marcha, sin reiniciar; los ajustes del anfitrión son las reglas del servidor para todos
 [*]Avisos cortos en el juego y una advertencia clara cuando los jugadores tienen versiones distintas de H3MP2
 [/list]
@@ -368,11 +360,11 @@ Cooperativo y PvP para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 
 [size=4][b]Requisitos[/b][/size]
 [list]
-[*]Tu propia copia comprada de H3VR2, versión del juego [b]20261210B[/b], en [b]Venture 0.3.0[/b] en un PC con Windows
-[*][b]Solo PC / Venture[/b] - no funciona en una Quest independiente
-[*]Cada jugador necesita H3MP2 1.0.0 y su propia copia del juego
+[*]Tu propia copia comprada de H3VR2, versión del juego [b]20261215C[/b], en [b]Venture 0.3.0[/b] o [b]RETUBED[/b] en un PC con Windows
+[*][b]Solo PC (Venture o RETUBED)[/b] - no funciona en una Quest independiente
+[*]Cada jugador necesita H3MP2 1.2.0 y su propia copia del juego
 [*]Para el archivo «mod only»: el [b]H3VR2 Mod Manager[/b] (su propia página aquí en Nexus y [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]en GitHub[/url])
-[*]Funciona con nuestros otros mods de H3VR2 ([b]Cursed[/b] va incluido, Hands of a Pro)
+[*]Funciona con nuestros otros mods de H3VR2: [b]Cursed[/b] (va incluido) y Hands of a Pro
 [/list]
 
 [size=4][b]Instalación[/b][/size]
@@ -387,17 +379,15 @@ El mod y el Mod Manager envían informes de errores (líneas del registro, sin a
 
 [size=4][b]Limitaciones conocidas[/b][/size]
 [list]
-[*]Cajas de relés en las incursiones: sacar o meter un relé aún no se comparte
-[*]Algunos objetos que están en la base (herraduras, la llave de tubo...) no se ven en la mano del otro jugador
 [*]Los maletines y contenedores de plástico de las incursiones no se pueden pasar; pasad lo que hay dentro
-[*]Ligado a la versión del juego 20261210B: tras una actualización del juego hace falta una versión nueva (el Mod Manager te avisa)
+[*]Ligado a la versión del juego 20261215C: tras una actualización del juego hace falta una versión nueva (el Mod Manager te avisa)
 [/list]
 
 [size=4][b]Errores[/b][/size]
 Usa la pestaña Bugs, los comentarios o Discord [b]immortal_souul[/b]. Adjunta los registros: Mod Manager - [b]Herramientas[/b] - [b]Reunir y guardar...[/b], y di más o menos cuándo pasó.
 
 [size=4][b]Cómo se hizo este mod (cómo se usó la IA)[/b][/size]
-El código del mod lo escribió el asistente de IA [b]Claude[/b] (Anthropic) bajo mi dirección. Yo decidí qué debía hacer el mod y cómo funciona el cooperativo (qué se comparte y qué es personal), y cada versión la probamos con el visor yo y los testers, con registros y vídeos tras cada sesión. La IA escribió el mod en C++, el protocolo de red y el Mod Manager, analizó el código del juego para encontrar qué interceptar y corrigió lo que encontramos en las pruebas. No se incluye arte, modelos, texturas ni audio generados por IA; las imágenes y vídeos son de nuestras propias partidas.
+El código del mod lo escribió el asistente de IA [b]Claude[/b] (Anthropic) bajo mi dirección. Yo decidí qué debía hacer el mod y cómo funciona el cooperativo (qué se comparte y qué es personal), y cada versión la probamos con el visor yo y los testers, con registros y vídeos tras cada sesión. La IA escribió el mod en C++, el protocolo de red y el Mod Manager, analizó el código del juego para encontrar qué interceptar y corrigió lo que encontramos en las pruebas. No se incluye arte, modelos, texturas ni audio generados por IA (el menú de la muñeca lo dibuja el propio código del mod); las imágenes y vídeos son de nuestras propias partidas.
 
 [size=4][b]Licencia[/b][/size]
 © 2026 ImmortalSouull. Todos los derechos reservados - este mod [b]no es de código abierto[/b]. Solo se publica aquí en Nexus Mods y en [url=https://github.com/ImmortalSouull/h3mp2]GitHub[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (nombrando el mod, su autor ImmortalSouull y la página de donde lo descargaste, con un enlace) y añadirlo a Colecciones de Nexus. Resubidas, versiones modificadas, traducciones y reutilizar el código necesitan mi permiso - Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/h3mp2/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].

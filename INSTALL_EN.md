@@ -1,4 +1,4 @@
-# Installing H3MP2 (Venture on PC)
+# Installing H3MP2 (Venture or RETUBED on PC)
 
 *Русская версия: [INSTALL.md](INSTALL.md).*
 
@@ -7,15 +7,15 @@
 the code on the **"Play"** page → both start the game.
 
 > **Important**
-> - Works only in **Venture** on PC. The patched game will not run on a real Quest.
-> - Every player needs **their own purchased** H3VR2 in Venture. This repository contains no game files.
+> - Works in **Venture** and **RETUBED** on PC. The patched game will not run on a real Quest.
+> - Every player needs **their own purchased** H3VR2. This repository contains no game files.
 >   The app changes only your own copy on your own PC; never share it.
-> - Built for game version **20261210B** (folder `200596` in Venture) and **Venture 0.3.0**. Every player needs
->   the same game version and H3MP2 1.0.0 (the game warns when players have different versions).
+> - Built for game version **20261215C** (folder `200599` in Venture) and **Venture 0.3.0** or **RETUBED**. Every player needs
+>   the same game version and H3MP2 1.2.0 (the game warns when players have different versions).
 
 ## 1. Download
 
-`H3MP2-1.0.0.zip` in [Releases](../../releases/latest) → **Assets**. Every player needs the same version.
+`H3VR2-Mod-Manager-h3mp2-1.3.0.zip` in [Releases](../../releases/latest) → **Assets**. Every player needs the same version.
 
 | File in the zip | What it is |
 |---|---|
@@ -23,8 +23,8 @@ the code on the **"Play"** page → both start the game.
 | `ПРОЧТИ.txt`, `README_EN.txt` | short guide (Russian, English) |
 | `LICENSE.txt`, `THIRD_PARTY_NOTICES.txt` | license and third-party parts |
 
-The server, the connection check and restoring the original game are all in the program. `h3mp2.qmod` next to
-the zip under Assets is the mod alone, for players who already have
+The server, the connection check and restoring the original game are all in the program. Next to it under Assets is the
+mod alone, `h3mp2.qmod` for Venture and `ImmortalSouull-H3MP2-1.2.0.zip` for RETUBED, for players who already have
 [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager): open it with the program ("Add mod").
 
 Already have an older H3MP2 test build or the H3MP2 app 0.10.x? Press "Update" in it, or just run the new setup
@@ -56,6 +56,17 @@ game code and license checks are not touched.
 The **Cursed** mod is on the **"Mods"** page → "Included mods" → "Install" and works together with H3MP2.
 In co-op it is best if every player has it. Any other `.qmod` mod goes the same way: "Add mod (.qmod)" or drop
 the file into the window; each mod has a switch and a bin to turn it off or remove it.
+
+### If you play in RETUBED (the PC VR version)
+
+1. Open RETUBED once and let it build the game from your own copy of H3VR2, then close the game.
+2. Run the same setup. If both Venture and RETUBED are on the PC, the program asks which one you play in; you can
+   switch at any time on the "Status" page. If RETUBED is not found, press **"Choose the RETUBED folder"**.
+3. If mods are off in RETUBED, press **"Turn mods on"**: RETUBED downloads its own mod loader (BepInEx).
+4. On the **"Mods"** page press **"Install"** next to H3MP2. Settings are kept in RETUBED's
+   `BepInEx\config\h3mp2.cfg`, with the same keys as below.
+
+The rest is the same. Venture and RETUBED players use the same server and the same code.
 
 ## 3. Connect the PCs
 
@@ -89,8 +100,8 @@ The game uses UDP port **7777** on the server PC. Pick one way:
 3. Both press **"Start game"** (or start H3VR2 in Venture) and go to the base. You see each other within
    5–10 seconds. If the connection drops, the mod reconnects by itself.
 
-In the game: short notices in front of you, and an H3MP2 block in the game's wrist menu (under the version line)
-with the server and players. To disconnect or connect again, hold a fingertip on it for 1.5 seconds.
+In the game: short notices, and an H3MP2 panel above the game's wrist menu with the server and the players. To disconnect
+or connect again, hold a fingertip on "Disconnect" or "Connect" for 1.5 seconds.
 
 A fallback without a separate server: "Host" → "No server: my game is the host". Then friends can play only
 while you are in the game.
@@ -99,12 +110,12 @@ while you are in the game.
 
 The **"Options"** page writes `h3mp2.cfg` of every account at once and takes effect at once, even in a running game
 (within a second or two). If you host, the server's rules change for every player without a restart.
-In the headset the same can be changed in the game's wrist menu: "[ Settings ]" above the H3MP2 block (rest a
-finger on a line for half a second); the "Server rules" section is there for the host only.
+In the headset the same can be changed from the wrist menu: "Settings" on the H3MP2 panel, then rest a finger on a line for
+half a second. The tab "Rules" shows the server's rules; only the host can change them.
 "Everything on (recommended)" is the recommended set; "Nothing extra" turns off the notices and the wrist menu block.
 
 The file is in `%LOCALAPPDATA%\Venture\data\users\<id>\com.rustltd.h3vr2\external\ModData\com.rustltd.h3vr2\`
-("Help" → "h3mp2.cfg folder"). It can be edited by hand too:
+("Help" → "Mod settings folder"). It can be edited by hand too:
 
 | Key | Default | What it does |
 |---|---|---|
@@ -114,10 +125,11 @@ The file is in `%LOCALAPPDATA%\Venture\data\users\<id>\com.rustltd.h3vr2\externa
 | `items` | `1` | items lying in the world |
 | `spawned` | `1` | an item from the terminal shows up for others at once, not after it is held |
 | `give` | `1` | take the other player's item by hand |
+| `snatch` | `1` | take what another player is holding out of their hand, work their gun's bolt |
 | `shots`, `sounds`, `rounds`, `hits`, `blasts` | `1` | shots, gun sounds, rounds, bullets, explosions |
 | `slowmo` | `1` | slowmotion slows everyone |
 | `raid` | `1` | shared raid: follow whoever starts a raid first |
-| `notify`, `wristmenu` | `1` | notices in front of you, H3MP2 block in the wrist menu |
+| `notify`, `wristmenu` | `1` | notices in the game, H3MP2 panel above the wrist menu |
 | `pvp` | `1` | friendly fire: other players' bullets hurt you |
 | `pvp_melee` | `1` | melee weapons hurt other players (together with `pvp`) |
 | `pvp_grenades` | `1` | other players' grenades hurt you (together with `pvp`) |
@@ -130,9 +142,11 @@ The file is in `%LOCALAPPDATA%\Venture\data\users\<id>\com.rustltd.h3vr2\externa
 | `labels`, `clothes` | `1` | nicknames above players, other players' clothes (personal) |
 | `nick_color` | — | the colour of your nickname for the others, `#rrggbb` (empty = white) |
 | `nick_colors` | `1` | show the others' nickname colours (personal) |
-| `menu_accent` | — | the wrist menu's highlight colour, `#rrggbb` (empty = the usual blue; personal) |
+| `menu_style` | `classic` | the look of the wrist menu: `classic` (grey) or `bunker`; the Mod Manager writes it with its own style (personal) |
+| `menu_accent` | — | the wrist menu's highlight colour, `#rrggbb` (empty = the look's own; personal) |
 | `lang` | `en` | language of the in-game texts: `ru`, `en`, `pl`, `de`, `es` |
 | `sentry` | `1` | diagnostic reports to the author |
+| `log_detail` | `0` | `1` = more of these reports and one more line a minute in the log |
 
 ## Updates
 
@@ -143,8 +157,8 @@ out, "Update now" downloads it, verifies it, replaces the program and reinstalls
 
 So that the author sees errors without anyone mailing logs, the mod sends diagnostic reports: lines of
 the mod's own log (which game functions were found, what was sent and received, warnings), the mod
-version, the game version and the nickname from the settings. IP addresses are cut out of the text; no
-game files, saves or account data are sent. A report goes to the game server (`h3mp_node.exe`), which
+version, the game version and a random code instead of your nickname (made once on your PC, so that the reports of
+two players can be told apart). Nicknames, IP addresses and your Windows user name are cut out before a line is written; no game files, saves or account data are sent. A report goes to the game server (`h3mp_node.exe`), which
 passes it on to [Sentry](https://sentry.io) (stored in the EU). On receipt Sentry works out the country
 and city of the server PC; the address itself is not kept. The app sends its own errors the same way
 (with the mod, game and Venture versions; paths with your user name are hidden).
